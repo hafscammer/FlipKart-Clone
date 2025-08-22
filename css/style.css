@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bebas+Neue&family=Edu+AU+VIC+WA+NT+Arrows:wght@400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Protest+Revolution&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bebas+Neue&family=Edu+AU+VIC+WA+NT+Arrows:wght@400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Protest+Revolution&display=swap');
+:root{
+    --bg-color: #211cac;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background: var(--bg-color);
+    font-family: "Lato", serif;
+}
+
+main .cont{
+    background-color: #6a4c4c4f;
+    font-family: "Bebas Neue", serif;}
+.logo{
+    display: flex;
+    justify-content: flex-start;
+    height: 60px;
+    align-items: center;
+}
+ul{
+    display: flex;
+    justify-content: flex-start;
+    height: 60px;
+    align-items: center;
+}
+nav{
+    display: flex;
+}
+nav ul li{
+    list-style: none;
+    padding: 0 23px;
+} 
+nav ul li a{
+    color: white;
+    text-decoration: none;
+}
+nav ul li a:hover{
+    color: whitesmoke;
+    font-weight: bolder;
+}
+.search{
+    display: flex;
+    align-items: center;
+}
+.search #n{
+    width: 400px;
+    height: 25px;
+    border-radius: 2px;
+    margin: 0 -30px 0 55px;
+}
+.search input{
+    padding: 0 12px;
+}
+.btn{
+    background: #2821fa;
+    color: white;
+    cursor: pointer;
+    width: 25px;
+}
+.log{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 588px;
+}
+.log #login{
+    background-color: #2821e54e;
+    color: white;
+    height: 25px;
+    width: 60px;
+}
+.cont{
+    /* min-height: calc(100% - 60px - 12vh ); */
+    background-color: #7b74742e;
+}
+.slider{
+    width: 62vw;
+    margin: 12px auto 0 auto;
+}
+
+.tag{
+    display: flex;
+    justify-content: space-between;
+}
+.tag h3{
+    background: #2821fa;
+    color: white;
+    height: 24px;
+}
+.card{
+    width: 90vw;
+    margin: 18px auto;
+    font-family: "Lato", serif;
+    background: aliceblue;
+    overflow: hidden;
+}
+
+.card-items{
+    width: 10vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 4px 37px;
+}
+
+.card-collection{
+    display: flex;
+    justify-content: center;
+    margin: 5px 0;
+}
+
+.cards-collection {
+    display: flex;
+    justify-content: center;
+    margin: 5px 0 5px 226px;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    height: 25vh;
+    font-family: "Lato", serif;
+}
+footer ul{
+    display: block;
+    margin: 15px 0;
+}
+footer ul li{
+    list-style: none;
+}
+.end{
+    display: flex;
+    justify-content:space-around;
+    margin: 34px 0;
+}
+.end h2{
+    text-align: center;
+}

@@ -1,0 +1,97 @@
+@media screen and (max-width: 1000px) {
+    body {
+        width: 100vw;
+    }
+
+
+    nav {
+        flex-direction: column;
+    }
+
+
+    .logo {
+        display: flex;
+        justify-content: flex-start;
+        margin: 12px 0 -10px 0;
+        width: 719px;
+    }
+    .logo img{
+        margin: 0 0 0 -16vw;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+
+    .search {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 0 14px 0;
+    }
+
+    .search #n {
+        margin: 0 -30px 0 0;
+        width: 185px;
+    }
+
+    .log {
+        width: 60px;
+        position: absolute;
+        right: 2vw;
+        top: 3vh;
+    }
+   
+
+    .slider {
+        width: 100vw;
+    }
+
+    .slider img {
+        width: 96vw;
+        margin: 1vh 2vw;
+        height: 35vh;
+    }
+
+    .card {
+        overflow: auto;
+    }
+
+    .card-items {
+        padding: 2vw 2vw;
+        overflow-x: clip;
+    }
+
+    .card-items img {
+        height: 12vh;
+        width: 11vw;
+    }
+
+    .cards-collection {
+        margin: 0vw 1vw 2vw 15vw;
+        }
+
+
+    .tag h3 {
+        height: 20px;
+        width: 85px;
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .lines {
+        overflow-x: initial;
+        font-size: 10px;
+    }
+
+    .tag h2 {
+        margin: 8px 0;
+        font-size: 14px;
+    }
+
+    .my2 {
+        margin: 8px 0;
+        font-size: 14px;
+    }
+
+}
